@@ -62,11 +62,12 @@ const pendingTasks = totalTasks - completedTasks;
         <button onClick={() => setFilter("pending")}>Pending</button>
       </div>
 
-      <TaskList
-        tasks={filteredTasks}
-        deleteTask={deleteTask}
-        toggleComplete={toggleComplete}
-      />
+     <TaskList
+  tasks={filteredTasks}
+  deleteTask={deleteTask}
+  toggleComplete={toggleComplete}
+  editTask={editTask}
+/>
 
     </div>
   );
