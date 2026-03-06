@@ -1,13 +1,180 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  margin:0;
+  padding:0;
+  text-align:center;
+
+  background: linear-gradient(120deg,#1f2937,#0f172a,#020617);
+  min-height:100vh;
+  color:white;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* title */
+
+h1{
+  margin-top:40px;
+  font-weight:600;
+}
+
+/* stats */
+
+p{
+  opacity:0.9;
+}
+
+/* input area */
+
+form{
+  margin:20px;
+}
+
+input{
+  padding:12px;
+  width:260px;
+  border:none;
+  border-radius:8px;
+  outline:none;
+}
+
+button{
+  padding:9px 16px;
+  margin-left:8px;
+  background:#2563eb;
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:500;
+  transition:0.2s;
+}
+
+button:hover{
+  background:#1d4ed8;
+}
+
+/* filter buttons */
+
+div button{
+  margin:10px;
+}
+
+/* task card (glass effect) */
+
+ul{
+  padding:0;
+}
+
+li{
+  list-style:none;
+  width:400px;
+  margin:14px auto;
+  padding:16px;
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+
+  border-radius:12px;
+
+  background:rgba(255,255,255,0.12);
+  backdrop-filter: blur(10px);
+
+  border:1px solid rgba(255,255,255,0.2);
+
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+li span{
+  flex:1;
+  text-align:left;
+}
+
+li input{
+  transform:scale(1.2);
+}
+
+li button{
+  padding:6px 12px;
+}
+/* glossy background layers */
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  margin:0;
+  padding:0;
+  text-align:center;
+  min-height:100vh;
+  color:white;
+
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255,255,255,0.15), transparent 40%),
+    radial-gradient(circle at 80% 10%, rgba(120,120,255,0.25), transparent 45%),
+    radial-gradient(circle at 50% 100%, rgba(255,255,255,0.08), transparent 50%),
+    linear-gradient(135deg,#0f172a,#1e293b,#020617);
+}
+
+/* title glow */
+
+h1{
+  margin-top:40px;
+  font-weight:600;
+  text-shadow:0 4px 18px rgba(255,255,255,0.25);
+}
+
+/* glossy task card */
+
+li{
+  list-style:none;
+  width:400px;
+  margin:14px auto;
+  padding:16px;
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+
+  border-radius:14px;
+
+  background:linear-gradient(
+    145deg,
+    rgba(255,255,255,0.18),
+    rgba(255,255,255,0.05)
+  );
+
+  backdrop-filter:blur(14px);
+
+  border:1px solid rgba(255,255,255,0.25);
+
+  box-shadow:
+    0 8px 25px rgba(0,0,0,0.4),
+    inset 0 1px 1px rgba(255,255,255,0.25);
+}
+
+/* button shine */
+
+button{
+  padding:9px 16px;
+  margin-left:8px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:500;
+  color:white;
+
+  background:linear-gradient(180deg,#3b82f6,#2563eb);
+
+  box-shadow:
+    0 4px 12px rgba(0,0,0,0.3),
+    inset 0 1px 0 rgba(255,255,255,0.3);
+
+  transition:0.2s;
+}
+
+button:hover{
+  transform:translateY(-1px);
+  box-shadow:
+    0 6px 18px rgba(0,0,0,0.4),
+    inset 0 1px 0 rgba(255,255,255,0.35);
 }
